@@ -1,0 +1,63 @@
+@import "./fonts.css";
+@import "./reset.css";
+@import "./header.css";
+@import "./hero.css";
+@import "./about.css";
+@import "./gallery.css";
+@import "./project.css";
+@import "./contacts.css";
+@import "./footer.css";
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.primary-button {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, 0.01);
+  position: relative;
+  transition: 0.5s;
+}
+.primary-button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 61px;
+  height: 8px;
+  background: url(../icons/Arrow\ 1.svg);
+  transform: translate(-50%, -50%);
+}
+.primary-button:hover {
+  transform: scale(1.2);
+}
+.primary-button:active {
+  transform: scale(0.95);
+}
+.section-title {
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 90%;
+  color: #f3f3f3;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.section-title::before {
+  content: attr(data-span);
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 90%;
+  color: #f3f3f3;
+  text-transform: uppercase;
+}
